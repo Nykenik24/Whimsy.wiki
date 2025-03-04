@@ -1,0 +1,1 @@
+Welcome to the Whimsy wiki. This wiki contains documentation for installation, usage, front-end, back-end, etc. of Whimsy.
